@@ -1,9 +1,18 @@
-# 🎄 Christmas Treasure Hunt
+# Project Documentation
 
-Benvenuto nella caccia al tesoro Git!
+This is a sample project for learning Git.
 
-## Istruzioni
-1. Esplora la cronologia delle commit con `git log`
-2. Trova le commit che contengono i tesori nascosti
-3. Usa `git checkout <hash>` per viaggiare nel tempo
-4. Buona fortuna! 🍀
+## Installation
+
+```bash
+npm install
+```
+
+## Usage
+
+```bash
+npm start
+```
+
+# Last updated: mar 16 giu 2026, 17:16:41, CEST
+# Commit number: 2
